@@ -6,8 +6,8 @@
 
 **Processo de negócio principal:** 
 
-**Entidades:** 
+**Entidades:** Aluno, Matéria, Avaliação(prova ou projeto entregue pela plataforma)
 
-**Casos de uso:**
+**Casos de uso:** Manter Conta(CRUD), Acessar matéria(RU), Inscrever-se em matéria(CRU), Entregar avaliação(CRUD)
 
 **Telas a projetar:**
