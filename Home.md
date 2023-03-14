@@ -8,6 +8,6 @@
 
 **Entidades:** Aluno, Matéria, Avaliação(prova ou projeto entregue pela plataforma)
 
-**Casos de uso:** Manter Conta(CRUD), Acessar matéria(RU), Inscrever-se em matéria(CRU), Entregar avaliação(CRUD)
+**Casos de uso:** Criar Conta(C), Editar Conta(RUD), Acessar matéria(R), Criar Matéria(CRU), Entregar avaliação(CRUD)
 
 **Telas a projetar:** Tela inicial, Tela de Login/cadastro, Tela de matérias, Tela de "sala de aula", Tela de avaliação. 
