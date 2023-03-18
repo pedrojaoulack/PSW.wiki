@@ -6,7 +6,7 @@
 
 **Processo de negócio principal:** O usuário realiza o login, acessa a matéria de preferência, consulta material/lê comunicados/entrega avaliações.
 
-**Entidades:** Aluno, Matéria, Avaliação(prova ou projeto entregue pela plataforma)
+**Entidades:** Aluno, Matéria, Avaliação(Davi)
 
 **Casos de uso(16 no total):** Criar Conta(C), Editar Conta(RU), Deletar Conta(D), Acessar matéria(R), Criar Matéria(C), Criar categoria da matéria(RU), Deletar Matéria(D), Criar Avaliação(C), Editar Avaliação(RU), Fazer avaliação(RU), Cancelar Tentativa(D), Deletar Avaliação(D).
 
@@ -45,3 +45,20 @@
 | Fazer Avaliação |X|||
 | Cancelar Tentativa |X|||
 | Deletar Avaliação |||X|
+
+**Priorização dos Requisitos**
+
+| Caso de Uso |   Prioridade (0=mais imp) |
+| ----------- | --------- | 
+| Criar Conta |0|
+| Editar Conta |6|
+| Deletar Conta |7|
+| Criar Matéria |1|
+| Acessar Matéria |3|
+| Criar Categoria da Matéria |2|
+| Deletar Matéria |10|
+| Criar Avaliação |4|
+| Editar Avaliação |8|
+| Fazer Avaliação |5|
+| Cancelar Tentativa |9|
+| Deletar Avaliação |11|
