@@ -8,6 +8,23 @@
 
 **Entidades:** Aluno, Matéria, Avaliação(prova ou projeto entregue pela plataforma)
 
-**Casos de uso:** Criar Conta(C), Editar Conta(RUD), Acessar matéria(R), Criar Matéria(CRU), Entregar avaliação(CRUD)
+**Casos de uso:** Criar Conta(C), Editar Conta(RU), Deletar Conta(D), Acessar matéria(R), Criar Matéria(C), Criar categoria da matéria(RU), Deletar Matéria(D), Criar Avaliação(C), Editar Avaliação(RU), Fazer avaliação(RU), Cancelar Tentativa(D), Deletar Avaliação(D).
 
 **Telas a projetar:** Tela inicial, Tela de Login/cadastro, Tela de matérias, Tela de "sala de aula", Tela de avaliação. 
+
+**Matriz CRUD**
+
+| Caso de Uso |   Aluno   |  Matéria | Avaliação |
+| ----------- | --------- | -------- | --------- |
+| Criar Conta |C|||
+| Editar Conta |RU|||
+| Deletar Conta |D|||
+| Criar Matéria ||C||
+| Acessar Matéria ||R||
+| Criar Categoria da Matéria ||RU||
+| Deletar Matéria ||D||
+| Criar Avaliação |||C|
+| Editar Avaliação |||RU|
+| Fazer Avaliação |||RU|
+| Cancelar Tentativa |||RU|
+| Deletar Avaliação |||D|
