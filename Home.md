@@ -8,7 +8,7 @@
 
 **Entidades:** Aluno, Matéria, Avaliação(prova ou projeto entregue pela plataforma)
 
-**Casos de uso:** Criar Conta(C), Editar Conta(RU), Deletar Conta(D), Acessar matéria(R), Criar Matéria(C), Criar categoria da matéria(RU), Deletar Matéria(D), Criar Avaliação(C), Editar Avaliação(RU), Fazer avaliação(RU), Cancelar Tentativa(D), Deletar Avaliação(D).
+**Casos de uso(16 no total):** Criar Conta(C), Editar Conta(RU), Deletar Conta(D), Acessar matéria(R), Criar Matéria(C), Criar categoria da matéria(RU), Deletar Matéria(D), Criar Avaliação(C), Editar Avaliação(RU), Fazer avaliação(RU), Cancelar Tentativa(D), Deletar Avaliação(D).
 
 **Telas a projetar:** Tela inicial, Tela de Login/cadastro, Tela de matérias, Tela de "sala de aula", Tela de avaliação. 
 
@@ -28,3 +28,20 @@
 | Fazer Avaliação |||RU|
 | Cancelar Tentativa |||RU|
 | Deletar Avaliação |||D|
+
+**Matriz Perfil X Funcionalidade**
+
+| Caso de Uso |   Aluno   |  Professor | Administrador |
+| ----------- | --------- | -------- | --------- |
+| Criar Conta |X|X||
+| Editar Conta |X|X||
+| Deletar Conta |X|X||
+| Criar Matéria ||X||
+| Acessar Matéria |X|X||
+| Criar Categoria da Matéria ||X||
+| Deletar Matéria |||X|
+| Criar Avaliação ||X||
+| Editar Avaliação ||X||
+| Fazer Avaliação |X|||
+| Cancelar Tentativa |X|||
+| Deletar Avaliação |||X|
