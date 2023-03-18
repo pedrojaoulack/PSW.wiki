@@ -8,7 +8,7 @@
 
 **Entidades:** Aluno, Matéria, Avaliação(Davi)
 
-**Casos de uso(16 no total):** Criar Conta(C), Editar Conta(RU), Deletar Conta(D), Acessar matéria(R), Criar Matéria(C), Criar categoria da matéria(RU), Deletar Matéria(D), Criar Avaliação(C), Editar Avaliação(RU), Fazer avaliação(RU), Cancelar Tentativa(D), Deletar Avaliação(D).
+**Casos de uso(16 no total):** Criar Conta(C), Editar Conta(RU), Deletar Conta(D), Acessar matéria(R), Criar Matéria(C), Criar categoria da matéria(RU), Deletar Matéria(D), Criar Avaliação(C), Editar Avaliação(RU), Fazer avaliação(RU), Cancelar Tentativa(RU), Deletar Avaliação(D).
 
 **Telas a projetar:** Tela inicial, Tela de Login/cadastro, Tela de matérias, Tela de "sala de aula", Tela de avaliação. 
 
