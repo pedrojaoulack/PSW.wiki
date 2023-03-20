@@ -6,7 +6,7 @@
 
 **Processo de negócio principal:** O usuário realiza o login, acessa a matéria de preferência, consulta material/lê comunicados/entrega avaliações.
 
-**Entidades:** Aluno, Matéria, Avaliação(Davi)
+**Entidades:** Aluno(Emanuel), Matéria(Pedro), Avaliação(Davi)
 
 **Casos de uso(16 no total):** Criar Conta(C), Editar Conta(RU), Deletar Conta(D), Acessar matéria(R), Criar Matéria(C), Criar categoria da matéria(RU), Deletar Matéria(D), Criar Avaliação(C), Editar Avaliação(RU), Fazer avaliação(RU), Cancelar Tentativa(RU), Deletar Avaliação(D).
 
